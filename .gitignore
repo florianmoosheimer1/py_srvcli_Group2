@@ -1,0 +1,9 @@
+# ROS 2 Build Artefakte (sollten ignoriert werden)
+build/
+install/
+log/
+.pytest_cache/
+
+# Python-Zwischendateien ignorieren
+__pycache__/
+*.pyc
